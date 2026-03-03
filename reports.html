@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitGym Admin | Reports</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand"><div class="brand-icon"><i class="bi bi-shield-check"></i></div><div><h2>FitGym Admin</h2><p>Management Portal</p></div></div>
+        <nav class="nav-menu">
+          <a class="nav-item" href="index.html"><i class="bi bi-grid"></i> Dashboard</a>
+          <a class="nav-item" href="members.html"><i class="bi bi-people"></i> Manage Members</a>
+          <a class="nav-item" href="plans.html"><i class="bi bi-box-seam"></i> Membership Plans</a>
+          <a class="nav-item" href="payments.html"><i class="bi bi-credit-card"></i> Payments</a>
+          <a class="nav-item" href="trainers.html"><i class="bi bi-person-badge"></i> Trainers</a>
+          <a class="nav-item active" href="reports.html"><i class="bi bi-bar-chart"></i> Reports</a>
+          <a class="nav-item" href="settings.html"><i class="bi bi-gear"></i> Settings</a>
+        </nav>
+      </aside>
+      <main class="main-content">
+        <header class="page-header"><button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle menu"><i class="bi bi-list"></i></button><div><h1>Reports</h1><p>Track gym performance metrics</p></div></header>
+        <section class="stats-grid">
+          <article class="stat-card"><h3>New Members</h3><p class="stat-value">+24</p><p class="stat-note">This month</p></article>
+          <article class="stat-card"><h3>Renewals</h3><p class="stat-value">82%</p><p class="stat-note">Average rate</p></article>
+          <article class="stat-card"><h3>Revenue Growth</h3><p class="stat-value">+8%</p><p class="stat-note">Compared to last month</p></article>
+          <article class="stat-card"><h3>Attendance</h3><p class="stat-value">74%</p><p class="stat-note">Peak slots</p></article>
+        </section>
+        <section class="panel">
+          <h2>Monthly Summary</h2>
+          <p class="panel-text">Performance is stable, renewals are healthy, and trainer utilization is improving.</p>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
