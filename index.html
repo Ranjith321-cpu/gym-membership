@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitGym Admin | Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="admin-layout">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-icon"><i class="bi bi-shield-check"></i></div>
+          <div>
+            <h2>FitGym Admin</h2>
+            <p>Management Portal</p>
+          </div>
+        </div>
+
+        <nav class="nav-menu">
+          <a class="nav-item active" href="index.html"><i class="bi bi-grid"></i> Dashboard</a>
+          <a class="nav-item" href="members.html"><i class="bi bi-people"></i> Manage Members</a>
+          <a class="nav-item" href="plans.html"><i class="bi bi-box-seam"></i> Membership Plans</a>
+          <a class="nav-item" href="payments.html"><i class="bi bi-credit-card"></i> Payments</a>
+          <a class="nav-item" href="trainers.html"><i class="bi bi-person-badge"></i> Trainers</a>
+          <a class="nav-item" href="reports.html"><i class="bi bi-bar-chart"></i> Reports</a>
+          <a class="nav-item" href="settings.html"><i class="bi bi-gear"></i> Settings</a>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <header class="page-header">
+          <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle menu"><i class="bi bi-list"></i></button>
+          <div>
+            <h1>Admin Dashboard</h1>
+            <p>Overview of your gym management system</p>
+          </div>
+        </header>
+
+        <section class="stats-grid">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon blue"><i class="bi bi-people"></i></span><span class="stat-trend up">+12%</span></div>
+            <h3>Total Members</h3>
+            <p class="stat-value">3</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon green"><i class="bi bi-person-check"></i></span><span class="stat-trend up">Active</span></div>
+            <h3>Active Members</h3>
+            <p class="stat-value">2</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon purple"><i class="bi bi-currency-rupee"></i></span><span class="stat-trend up">+8%</span></div>
+            <h3>Monthly Revenue</h3>
+            <p class="stat-value">₹18,497</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-icon orange"><i class="bi bi-graph-up-arrow"></i></span><span class="stat-trend">3</span></div>
+            <h3>Total Trainers</h3>
+            <p class="stat-value">3</p>
+          </article>
+        </section>
+
+        <section class="alerts">
+          <div class="alert danger"><i class="bi bi-exclamation-circle"></i><div><strong>1 Expired Membership</strong><p>Contact members to renew their memberships</p></div></div>
+          <div class="alert warning"><i class="bi bi-exclamation-circle"></i><div><strong>1 Pending Payment</strong><p>Follow up on pending payments</p></div></div>
+        </section>
+
+        <section class="split-grid">
+          <article class="panel">
+            <h2>Recent Members</h2>
+            <div class="row-item"><div class="avatar">R</div><div><h4>Ranjith Kumar</h4><p>Premium Plan</p></div><span class="badge success">active</span></div>
+            <div class="row-item"><div class="avatar">A</div><div><h4>Anita Roy</h4><p>Basic Plan</p></div><span class="badge neutral">new</span></div>
+          </article>
+          <article class="panel">
+            <h2>Recent Payments</h2>
+            <div class="row-item payment"><div><h4>Ranjith Kumar</h4><p>15/12/2025 • Premium</p></div><div class="amount">₹9,999</div></div>
+            <div class="row-item payment"><div><h4>Anita Roy</h4><p>14/12/2025 • Basic</p></div><div class="amount">₹4,499</div></div>
+          </article>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
